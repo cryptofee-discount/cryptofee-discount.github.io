@@ -14,3 +14,4 @@ https://wcuretx.site/zh-CN/register?vipCode=duo0
 
 注册后，联系QQ：1758712597 ，发送你的UID，我帮你调整比例
 另外还有Bybit返佣40%，热币返佣90%等二线平台，只建议小资金尝试，感兴趣也可以问！
+<img width="1024" height="903" alt="image" src="https://github.com/user-attachments/assets/4a711514-2757-4e65-808f-9fb3e978ffea" />
